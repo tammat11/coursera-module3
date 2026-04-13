@@ -1,0 +1,99 @@
+body {
+  font-family: "Archivo", sans-serif;
+  background: #f5efe3;
+  color: #1d1d1d;
+}
+
+#header-nav {
+  background-color: #d46a3a;
+  border: 0;
+  border-radius: 0;
+  box-shadow: 0 10px 30px rgba(90, 37, 13, 0.16);
+}
+
+.navbar-brand {
+  color: #fff7ec !important;
+  font-size: 1.9em;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  line-height: 50px;
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.navbar-brand:hover,
+.navbar-brand:focus {
+  color: #fff7ec !important;
+}
+
+.navbar-toggle {
+  margin-top: 8px;
+  border: 2px solid #fff7ec !important;
+}
+
+.navbar-default .navbar-toggle .icon-bar {
+  background-color: #fff7ec;
+}
+
+.navbar-default .navbar-toggle:hover,
+.navbar-default .navbar-toggle:focus {
+  background-color: #b24f25;
+}
+
+.mobile-menu {
+  margin-top: 0;
+  margin-bottom: 0;
+  background: rgba(255, 247, 236, 0.96);
+}
+
+.mobile-menu li {
+  border-top: 1px solid rgba(180, 108, 67, 0.35);
+}
+
+.mobile-menu li a {
+  color: #5c2d15 !important;
+  font-size: 1.2em;
+  font-weight: 600;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.page-title {
+  margin-top: 10px;
+  margin-bottom: 30px;
+  font-size: 2.6em;
+  font-weight: 800;
+}
+
+.menu-card {
+  min-height: 1200px;
+  padding: 25px 30px;
+  margin-bottom: 30px;
+  background: linear-gradient(180deg, #fff8ef 0%, #ffe7c8 100%);
+  border: 3px solid #d8a15d;
+  box-shadow: 0 20px 45px rgba(91, 57, 31, 0.12);
+}
+
+.menu-card h2 {
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-size: 2em;
+  font-weight: 700;
+}
+
+.menu-card p {
+  font-size: 1.1em;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.back-link a {
+  color: #8f3f1c;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.back-link a:hover,
+.back-link a:focus {
+  text-decoration: underline;
+}
