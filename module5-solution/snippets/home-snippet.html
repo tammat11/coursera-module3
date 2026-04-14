@@ -1,0 +1,22 @@
+<div class="jumbotron">
+  <img src="images/jumbotron_768.jpg" alt="Picture of restaurant" class="img-responsive visible-xs">
+</div>
+
+<div id="home-tiles" class="row">
+  <div class="col-md-4 col-sm-6 col-xs-12">
+    <a href="#" onclick="$dc.loadMenuCategories();"><div id="menu-tile"><span>menu</span></div></a>
+  </div>
+  <div class="col-md-4 col-sm-6 col-xs-12">
+    <a href="#" onclick="$dc.loadMenuItems({{randomCategoryShortName}});">
+      <div id="specials-tile"><span>specials</span></div>
+    </a>
+  </div>
+  <div class="col-md-4 col-sm-12 col-xs-12">
+    <a href="https://www.google.com/maps/place/7105+Reisterstown+Rd,+Baltimore,+MD+21215/@39.3671235,-76.7093222,17z/data=!3m1!4b1!4m2!3m1!1s0x89c81a14e7fd48e3:0x41ba43288ec7b6d!6m1!1e1" target="_blank">
+      <div id="map-tile">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m12!1m12!1m12!1m3!1d3084.6750944061543!2d-76.7115108846356!3d39.36712347950005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c81a14e7fd48e3%3A0x41ba43288ec7b6d!2s7105+Reisterstown+Rd%2C+Baltimore%2C+MD+21215!5e0!3m2!1sen!2sus!4v1462211599813" width="100%" height="250" frameborder="0" style="border:0" allowfullscreen></iframe>
+        <span>map</span>
+      </div>
+    </a>
+  </div>
+</div><!-- #home-tiles -->
